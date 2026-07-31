@@ -1,4 +1,11 @@
-README.md
+# *******************************************************
+# Nom ......... : Extracteur_Ch.py
+# Rôle ........ : Extraire des chapitres spécifiques d'un PDF source
+# Auteur ...... : Liscalina
+# Version ..... : V0.2 du 29/07/2026
+# contexte .... : Vibe Codé pour des besoins pratiques
+# Compilation . : python Extracteur_Ch.py (nécessite Ghostscript d'installé)
+#********************************************************/
 
 # Extracteur de Chapitres PDF
 
